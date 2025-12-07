@@ -1,0 +1,236 @@
+
+/* //עיצוב הקלפים */
+.btn{
+    width: 100px;
+    height: 100px;
+    color: red;
+    font-family: cursive;
+    font-size: 150%;
+    border-radius: 20%;
+    border-style: dashed;
+    text-align: center; 
+    margin:1%;
+    padding: 5%,5%;
+}
+/* עיצוב דף ההרשמה */
+#divR
+{
+    text-align: center;
+    font-family: cursive;
+    margin-top: 10%;
+}
+/* הכתוב בדף הבית בצד ימין */
+#divH
+{
+    text-align: right;
+}
+/* עיצוב הקוטרות משניות */
+h3
+{
+    font-family:  Gveret Levin AlefAlefAlef;
+    color:rgb(239, 13, 51);
+}
+/* עיצוב המלל */
+text
+{
+    font-family: Arial;
+    color: white;
+    font-size: 130%;
+    margin-left: 15%;
+   
+}
+/* רקע דף הבית */
+/* עיצוב הקוטרת */
+h1
+{
+    text-align: center;
+    font-size: 200%;
+    color:rgb(239, 13, 51);
+    font-family: Gveret Levin AlefAlefAlef;
+}
+/* עיצוב כפתור להרשמה */
+.enter
+{
+    width: 100px;
+    height: 50px;
+    margin-top: 7%;
+    color: rgb(239, 13, 51);
+    font-family: Gveret Levin AlefAlefAlef;
+    font-size: 100%;
+    border-radius: 20%;
+    text-align: center; 
+    margin:1%;
+    padding: 5%,5%;
+}
+/* עיצוב הכותרת של התור */
+#myLable
+{
+    text-align: center;
+    font-family: serif;
+    color: yellow;
+    font-size: 200%;
+}
+.style2
+{
+    width: 100px;
+    height: 100px;
+    color: aqua;
+    font-family:Gveret Levin AlefAlefAlef;
+    font-size: 150%;
+    border-radius: 20%;
+    border-style: dashed;
+    text-align: center; 
+    margin:1%;
+    padding: 5%,5%;
+    background-color: rgb(239, 13, 51);
+}
+
+
+.style1
+{
+    width: 100px;
+    height: 100px;
+    font-family: Gveret Levin AlefAlefAlef;
+    font-size: 150%;
+    border-radius: 20%;
+    border-style:dashed;
+    text-align: center; 
+    margin:1%;
+    padding: 5%,5%;
+    /* background-color: coral; */
+}
+.style3
+{
+    width: 100px;
+    height: 100px;
+    color: rgb(239, 13, 51);
+    font-family: Gveret Levin AlefAlefAlef;
+    font-size: 150%;
+    border-radius: 20%;
+    border-style:dashed;
+    text-align: center; 
+    margin:1%;
+    padding: 5%,5%;
+    /* background-color: chartreuse; */
+    border-color:rgb(239, 13, 51);
+
+}
+.rama{
+    width: 100px;
+    height: 50px;
+    color: rgb(239, 13, 51);
+    font-family: Gveret Levin AlefAlefAlef;
+    font-size: 100%;
+    border-radius: 20%;
+    text-align: center; 
+    margin:1%;
+    padding: 5%,5%;
+    /* background-color: chartreuse; */
+    border-color: rgb(239, 13, 51);
+
+}
+#Div{
+    text-align: right;
+}
+.name1{
+    width: 200px;
+    height: 40px;
+    color:rgb(239, 13, 51);
+    font-family:Gveret Levin AlefAlefAlef ;
+    font-size: 100%;
+    border-radius: 15%;
+    text-align: center; 
+    margin:1%;
+    padding: 5%,5%;
+    /* background-color: chartreuse; */
+    border-color: red;
+}
+body{
+    background-color: rgb(130, 126, 127);
+}
+#gaim{
+    display: grid;
+    grid-template-areas:
+    "header header header"
+    "nav nav nav"
+    "aside aside article"
+    "footer footer footer";
+    grid-template-columns:38% 42% 20% ;
+    grid-template-rows: 5% 5% 85% 5%;
+    height: 100%;
+}
+header{grid-area: header;}
+nav{grid-area: nav;}
+aside{grid-area: aside;}
+article{grid-area:article;}
+footer{grid-area: footer;}
+.welcome{
+    width: 200px;
+    height: 40px;
+    color:rgb(239, 13, 51);
+    font-family:Gveret Levin AlefAlefAlef ;
+    font-size: 100%;
+    border-radius: 15%;
+    text-align: center; 
+    margin:1%;
+    padding: 5%,5%;
+    /* background-color: chartreuse; */
+    border-color: red;
+}
+.welcome1{
+    width: 200px;
+    height: 50px;
+    color:rgb(239, 13, 51);
+    font-family:Gveret Levin AlefAlefAlef ;
+    font-size: 100%;
+    border-radius: 15%;
+    /* text-align: center;  */
+    margin:1%;
+    padding: 5%,5%;
+    /* background-color: chartreuse; */
+    border-color: red;
+    margin-top: 5%;
+    margin-right: 70%;
+}
+#myLable{
+    margin-left: 30%;
+    color: rgb(239, 13, 51);
+    font-family:Gveret Levin AlefAlefAlef ;
+
+}
+
+.btn1{
+    width: 120px;
+    height: 50px;
+    color: rgb(239, 13, 51);
+    font-family:Gveret Levin AlefAlefAlef;
+    font-size: 100%;
+    /* border-radius: 20%; */
+    /* border-style:dashed; */
+    text-align: center; 
+    /* margin:1%;
+    padding: 5%,5%; */
+    /* background-color: chartreuse; */
+    /* border-color:rgb(239, 13, 51); */
+}
+#divTbl{
+    margin-top: 30%;
+}
+#divHs{
+    text-align: center;
+    margin-top: 15%;
+}
+
+.lbl{
+    color:  rgb(239, 13, 51);
+    font-size: 500%;
+    font-family: Gveret Levin AlefAlefAlef;
+}
+#divW{
+    text-align: center;
+    margin-top: 20%;
+}
+#divS{
+    text-align: center;
+    margin-top: 20%;
+}
